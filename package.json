@@ -1,0 +1,23 @@
+{
+  "name": "eviweb",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Read-only client for EviWeb (Slemi) school portals. No dependencies.",
+  "keywords": ["eviweb", "slemi", "eportal", "sola", "scraper", "slovenia"],
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "eviweb": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "inspect": "node tools/inspect.js",
+    "whoami": "node src/cli.js whoami"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": ["src", "README.md", "LICENSE"]
+}

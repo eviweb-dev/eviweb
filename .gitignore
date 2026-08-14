@@ -1,0 +1,10 @@
+node_modules/
+.env
+
+# Throwaway authorization probe. Never published, never handed over.
+authcheck.mjs
+
+# Captured pages are your own grades and absences. They never go in git.
+# The test data is not here: it is invented, inline, in test/portal.js.
+fixtures/
+debug/
